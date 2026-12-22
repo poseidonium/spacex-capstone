@@ -1,0 +1,5 @@
+Model,CV accuracy,Test accuracy,Parameters
+Logistic regression,0.8076190476190476,0.8333333333333334,{'model__C': 1}
+SVM,0.8342857142857142,0.8333333333333334,"{'model__C': np.float64(0.03162277660168379), 'model__gamma': np.float64(0.001), 'model__kernel': 'linear'}"
+Decision tree,0.8323809523809524,0.7777777777777778,"{'model__criterion': 'gini', 'model__max_depth': 6, 'model__min_samples_leaf': 1}"
+KNN,0.8333333333333334,0.9444444444444444,"{'model__n_neighbors': 8, 'model__p': 1}"
